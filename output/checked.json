@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798006788,
+  "generated_at": 1798093709,
   "source": "https://iptv-org.github.io/iptv/index.m3u",
   "candidate_count": 22,
   "available_count": 18,
@@ -19,7 +19,7 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.038,
+      "average_response": 0.115,
       "stability_score": 100.0,
       "media_confirmed": false,
       "width": 0,
@@ -44,8 +44,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.997,
-      "stability_score": 93.0,
+      "average_response": 1.613,
+      "stability_score": 87.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -54,7 +54,7 @@
       "fps": 25.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 99.0
     },
     {
       "name": "CCTV-11 (720p)",
@@ -69,8 +69,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.999,
-      "stability_score": 93.0,
+      "average_response": 1.442,
+      "stability_score": 87.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -79,7 +79,7 @@
       "fps": 30.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 99.0
     },
     {
       "name": "CCTV-12 (720p)",
@@ -94,17 +94,17 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 1.004,
-      "stability_score": 87.0,
+      "average_response": 0.793,
+      "stability_score": 93.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
       "resolution": "720p",
       "codec": "h264",
-      "fps": 25.0,
+      "fps": 30.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
-      "final_score": 99.0
+      "final_score": 100
     },
     {
       "name": "CCTV-13 (720p)",
@@ -119,8 +119,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.993,
-      "stability_score": 93.0,
+      "average_response": 2.033,
+      "stability_score": 81.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -129,7 +129,7 @@
       "fps": 30.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 93.0
     },
     {
       "name": "CCTV-14 HD (1080p)",
@@ -144,8 +144,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.678,
-      "stability_score": 93.0,
+      "average_response": 1.74,
+      "stability_score": 87.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -154,7 +154,7 @@
       "fps": 30.0,
       "declared_resolution": "1080p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 99.0
     },
     {
       "name": "CCTV-15 (720p)",
@@ -169,17 +169,17 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.678,
-      "stability_score": 93.0,
+      "average_response": 3.114,
+      "stability_score": 81.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
       "resolution": "720p",
       "codec": "h264",
-      "fps": 25.0,
+      "fps": 30.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 93.0
     },
     {
       "name": "CCTV-16 HD (1080p)",
@@ -194,7 +194,7 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.037,
+      "average_response": 0.117,
       "stability_score": 100.0,
       "media_confirmed": false,
       "width": 0,
@@ -219,8 +219,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.674,
-      "stability_score": 93.0,
+      "average_response": 1.398,
+      "stability_score": 87.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -229,7 +229,7 @@
       "fps": 30.0,
       "declared_resolution": "1080p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 99.0
     },
     {
       "name": "CCTV-2 (720p)",
@@ -244,7 +244,7 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.688,
+      "average_response": 0.808,
       "stability_score": 93.0,
       "media_confirmed": true,
       "width": 1280,
@@ -269,8 +269,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.685,
-      "stability_score": 93.0,
+      "average_response": 1.384,
+      "stability_score": 87.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -279,7 +279,7 @@
       "fps": 30.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 99.0
     },
     {
       "name": "CCTV-4K HD (1080p)",
@@ -294,8 +294,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.072,
-      "stability_score": 100.0,
+      "average_response": 0.228,
+      "stability_score": 97.0,
       "media_confirmed": false,
       "width": 0,
       "height": 0,
@@ -304,7 +304,7 @@
       "fps": 0,
       "declared_resolution": "4K",
       "is_true_4k": false,
-      "final_score": 100.0
+      "final_score": 97.0
     },
     {
       "name": "CCTV-5+ (1080p)",
@@ -319,8 +319,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.565,
-      "stability_score": 93.0,
+      "average_response": 0.247,
+      "stability_score": 97.0,
       "media_confirmed": false,
       "width": 0,
       "height": 0,
@@ -329,7 +329,7 @@
       "fps": 0,
       "declared_resolution": "1080p",
       "is_true_4k": false,
-      "final_score": 93.0
+      "final_score": 97.0
     },
     {
       "name": "CCTV-6 HD (1080p)",
@@ -344,8 +344,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.072,
-      "stability_score": 100.0,
+      "average_response": 0.228,
+      "stability_score": 97.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -369,7 +369,7 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.681,
+      "average_response": 0.761,
       "stability_score": 93.0,
       "media_confirmed": true,
       "width": 1280,
@@ -394,8 +394,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.677,
-      "stability_score": 93.0,
+      "average_response": 1.631,
+      "stability_score": 87.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -404,7 +404,7 @@
       "fps": 30.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 99.0
     },
     {
       "name": "CCTV-9 (576i)",
@@ -419,7 +419,7 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.07,
+      "average_response": 0.033,
       "stability_score": 100.0,
       "media_confirmed": false,
       "width": 0,
@@ -446,14 +446,14 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 1.008,
+      "average_response": 1.075,
       "stability_score": 87.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
       "resolution": "720p",
       "codec": "h264",
-      "fps": 25.0,
+      "fps": 30.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
       "final_score": 99.0
@@ -471,7 +471,7 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.038,
+      "average_response": 0.115,
       "stability_score": 100.0,
       "media_confirmed": false,
       "width": 0,
@@ -496,7 +496,7 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.688,
+      "average_response": 0.808,
       "stability_score": 93.0,
       "media_confirmed": true,
       "width": 1280,
@@ -521,8 +521,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.685,
-      "stability_score": 93.0,
+      "average_response": 1.384,
+      "stability_score": 87.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -531,7 +531,7 @@
       "fps": 30.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 99.0
     },
     {
       "name": "CCTV-4K HD (1080p)",
@@ -546,8 +546,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.072,
-      "stability_score": 100.0,
+      "average_response": 0.228,
+      "stability_score": 97.0,
       "media_confirmed": false,
       "width": 0,
       "height": 0,
@@ -556,7 +556,7 @@
       "fps": 0,
       "declared_resolution": "4K",
       "is_true_4k": false,
-      "final_score": 100.0
+      "final_score": 97.0
     },
     {
       "name": "CCTV-5+ (1080p)",
@@ -571,8 +571,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.565,
-      "stability_score": 93.0,
+      "average_response": 0.247,
+      "stability_score": 97.0,
       "media_confirmed": false,
       "width": 0,
       "height": 0,
@@ -581,7 +581,7 @@
       "fps": 0,
       "declared_resolution": "1080p",
       "is_true_4k": false,
-      "final_score": 93.0
+      "final_score": 97.0
     },
     {
       "name": "CCTV-6 [Geo-blocked]",
@@ -621,8 +621,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.072,
-      "stability_score": 100.0,
+      "average_response": 0.228,
+      "stability_score": 97.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -646,7 +646,7 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.681,
+      "average_response": 0.761,
       "stability_score": 93.0,
       "media_confirmed": true,
       "width": 1280,
@@ -671,8 +671,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.677,
-      "stability_score": 93.0,
+      "average_response": 1.631,
+      "stability_score": 87.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -681,7 +681,7 @@
       "fps": 30.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 99.0
     },
     {
       "name": "CCTV-9 (576i)",
@@ -696,7 +696,7 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.07,
+      "average_response": 0.033,
       "stability_score": 100.0,
       "media_confirmed": false,
       "width": 0,
@@ -721,8 +721,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.997,
-      "stability_score": 93.0,
+      "average_response": 1.613,
+      "stability_score": 87.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -731,7 +731,7 @@
       "fps": 25.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 99.0
     },
     {
       "name": "CCTV-11 (720p)",
@@ -746,8 +746,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.999,
-      "stability_score": 93.0,
+      "average_response": 1.442,
+      "stability_score": 87.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -756,7 +756,7 @@
       "fps": 30.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 99.0
     },
     {
       "name": "CCTV-12 (720p)",
@@ -771,17 +771,17 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 1.004,
-      "stability_score": 87.0,
+      "average_response": 0.793,
+      "stability_score": 93.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
       "resolution": "720p",
       "codec": "h264",
-      "fps": 25.0,
+      "fps": 30.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
-      "final_score": 99.0
+      "final_score": 100
     },
     {
       "name": "CCTV-13 (720p)",
@@ -796,8 +796,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.993,
-      "stability_score": 93.0,
+      "average_response": 2.033,
+      "stability_score": 81.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -806,7 +806,7 @@
       "fps": 30.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 93.0
     },
     {
       "name": "CCTV-13 HD (1080p)",
@@ -846,8 +846,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.678,
-      "stability_score": 93.0,
+      "average_response": 1.74,
+      "stability_score": 87.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -856,7 +856,7 @@
       "fps": 30.0,
       "declared_resolution": "1080p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 99.0
     },
     {
       "name": "CCTV-15 (720p)",
@@ -871,17 +871,17 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.678,
-      "stability_score": 93.0,
+      "average_response": 3.114,
+      "stability_score": 81.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
       "resolution": "720p",
       "codec": "h264",
-      "fps": 25.0,
+      "fps": 30.0,
       "declared_resolution": "720p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 93.0
     },
     {
       "name": "CCTV-16 HD (1080p)",
@@ -896,7 +896,7 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.037,
+      "average_response": 0.117,
       "stability_score": 100.0,
       "media_confirmed": false,
       "width": 0,
@@ -921,8 +921,8 @@
       "success_count": 3,
       "test_count": 3,
       "success_rate": 100.0,
-      "average_response": 0.674,
-      "stability_score": 93.0,
+      "average_response": 1.398,
+      "stability_score": 87.0,
       "media_confirmed": true,
       "width": 1280,
       "height": 720,
@@ -931,7 +931,7 @@
       "fps": 30.0,
       "declared_resolution": "1080p",
       "is_true_4k": false,
-      "final_score": 100
+      "final_score": 99.0
     },
     {
       "name": "Phoenix Chinese Channel (720p)",
